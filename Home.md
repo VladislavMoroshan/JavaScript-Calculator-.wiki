@@ -1,6 +1,6 @@
 
 ## Example isn't good code
-> The reason this approach isn't great is because each child element has an event listener associated with it. This goes back to our efficiency argument where this approach unnecessarily wastes memory.>
+> The reason this approach isn't great is because each child element has an event listener associated with it. This goes back to our efficiency argument where this approach unnecessarily wastes memory.
  
 ```
 var theParent = document.querySelector("#theDude");
