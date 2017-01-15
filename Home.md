@@ -77,7 +77,7 @@ function doSomething(e) {
 ```
 I have to deal with javascript issues like floating point number precisions. I write comments to describe what I did and why. I enjoyed working on this project. 
 
-I used **eval()** in count up an equation. I know eval is evil. But for this occasion it is a blessing. If you choose to work only with functions and get rid of eval() I certain your code will be mush more then my 80 lines. And when more your program then more would be entropy, bugs, and piss-off.   
+I used **eval()** in count up an equation. I know eval is evil. But for this occasion, it is a blessing. If you choose to work only with functions and get rid of eval() I certain your code will be mush more then my 80 lines. And with expanding size program would likely have more bugs, and we have to piss-off :)   
 
 
 ```javascript
