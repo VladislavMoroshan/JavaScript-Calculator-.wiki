@@ -3,6 +3,10 @@ JavaScript calculator
 
 Created on [codepen](http://codepen.io/Moroshan/pen/JEXJZx)
 
+_I didn't use any libraries or frameworks._ Only pure javascript, CSS and HTML of course too. 
+
+**Here is my HTML** 
+
 ```html
 <div id="calculator">
   
@@ -47,9 +51,13 @@ Created on [codepen](http://codepen.io/Moroshan/pen/JEXJZx)
 
 ```
 
+I didn't put the CSS code. You can look in the files if you want.
 
+===
 
+I tried to anticipate any issue that can take place. And I didn't want to write redundant lines of code. So I started with declarations variables and added eventListener to every button. First of all, I have freedom to choose which way to do this.
 
+Below example as many people add EventListener;
 
 ## Example isn't good code
 > The reason this approach isn't great is because each child element has an event listener associated with it. This goes back to our efficiency argument where this approach unnecessarily wastes memory.
@@ -67,6 +75,10 @@ function doSomething(e) {
     alert("Hello " + clickedItem);
 }
 ```
+I have to deal with javascript issues like floating point number precisions. I write comments to describe what I did and why. I enjoyed working on this project. 
+
+I used **eval()** in count up an equation. I know eval is evil. But for this occasion it is a blessing. If you choose to work only with functions and get rid of eval() I certain your code will be mush more then my 80 lines. And when more your program then more would be entropy, bugs, and piss-off.   
+
 
 ```javascript
 
