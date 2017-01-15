@@ -1,3 +1,7 @@
+JavaScript calculator
+===
+
+Created on [codepen](http://codepen.io/Moroshan/pen/JEXJZx)
 
 ```html
 <div id="calculator">
