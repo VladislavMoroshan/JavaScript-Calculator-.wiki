@@ -1,4 +1,3 @@
-JavaScript calculator
 ===
 
 Created on [codepen](http://codepen.io/Moroshan/pen/JEXJZx)
@@ -75,10 +74,10 @@ function doSomething(e) {
     alert("Hello " + clickedItem);
 }
 ```
-I have to deal with javascript issues like floating point number precisions. I write comments to describe what I did and why. I enjoyed working on this project. 
 
-I used **eval()** in count up an equation. I know eval is evil. But for this occasion, it is a blessing. If you choose to work only with functions and get rid of eval() I certain your code will be mush more then my 80 lines. And with expanding size program would likely have more bugs, and we have to piss-off :)   
+I used **eval()** in count up an equation. I know eval is evil. But for this occasion, it is a blessing. If you choose to work only with functions and get rid of eval() I certain your code will be mush more then my 80 lines. And more likely have more bugs. Construction **try{}**  and **catch {}** was handy. Also, I have to deal with javascript issues like floating point number precisions, like 0.1*0.1 and others. I enjoyed working on this project.    
 
+ Comments help you understand what I did and why. 
 
 ```javascript
 
